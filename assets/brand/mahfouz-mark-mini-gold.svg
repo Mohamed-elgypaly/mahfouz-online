@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="domeGlow_m_C9A227" cx="50%" cy="60%" r="52%">
+      <stop offset="0%" stop-color="#FAF8F3" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#FAF8F3" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FAF8F3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. Dome glow -->
+  <path d="M64 93 C58 59, 98 46, 128 19 C158 46, 198 59, 192 93 Z" fill="url(#domeGlow_m_C9A227)"/>
+
+  <!-- 2. Wider ogee dome matching original proportions -->
+  <path d="M64 93 C58 59, 98 46, 128 19 C158 46, 198 59, 192 93"
+        fill="none" stroke="#C9A227" stroke-width="11.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+
+  <!-- 3. Wider crossed Rahle legs with pointed feet -->
+  <polygon points="128,173 200,137 209,152 70,224 46,221 54,202 128,167" fill="#C9A227"/>
+  <polygon points="128,173 56,137 47,152 186,224 210,221 202,202 128,167" fill="#C9A227"/>
+  
+
+  <!-- 4. Solid V-shaped Mushaf cover -->
+  <path d="M128 96 C104 71, 72 68, 48 80 L19 149 L128 196 L237 149 L208 80 C184 68, 152 71, 128 96 Z" fill="#C9A227"/>
+
+  
+
+  <!-- 5. Arched symmetrical cream pages -->
+  <path d="M124 103 C103 80, 76 79, 55 92 L36 141 C74 126, 102 138, 124 166 Z" fill="#FAF8F3"/>
+  <path d="M132 103 C153 80, 180 79, 201 92 L220 141 C182 126, 154 138, 132 166 Z" fill="#FAF8F3"/>
+
+  <!-- 6. Bottom page-stack line -->
+  <path d="M34 147 C74 132, 103 144, 128 174 C153 144, 182 132, 222 147" fill="none" stroke="#FAF8F3" stroke-width="3.2" stroke-linecap="round"/>
+
+  
+  <path d="M62 110 C82 95, 102 96, 118 114" fill="none" stroke="#C9A227" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M54 130 C78 115, 100 116, 118 135" fill="none" stroke="#C9A227" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M194 110 C174 95, 154 96, 138 114" fill="none" stroke="#C9A227" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M202 130 C178 115, 156 116, 138 135" fill="none" stroke="#C9A227" stroke-width="6.5" stroke-linecap="round"/>
+</svg>
